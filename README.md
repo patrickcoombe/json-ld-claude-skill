@@ -2,11 +2,13 @@
 
 A Claude Code skill for auditing JSON-LD structured data on real websites.
 
+This is a work in progress! Super beta as of now, but it works for me. I use it to basically drop in on (mainly smaller) websites 
+
 Reads what's already on your pages. Judges whether the schema matches the content. Walks your sitemap and flags cross-page `@id` issues that no single-page validator catches. Writes a markdown report. Does not edit your files - it's report-only by design.
 
-The companion blog post: [jsonld.com/jsonld-audit-skill](https://jsonld.com/jsonld-audit-skill/) (TBD slug)
+The companion blog post here](https://jsonld.com/jsonld-audit-skill/) 
 
-## Install
+## How to install
 
 ```bash
 # Grab the latest release
