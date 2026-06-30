@@ -6,7 +6,7 @@ This is a work in progress! Super beta as of now, but it works for me. I use it 
 
 Reads what's already on your pages. Judges whether the schema matches the content. Walks your sitemap and flags cross-page `@id` issues that no single-page validator catches. Writes a markdown report. Does not edit your files - it's report-only by design.
 
-The companion blog post here](https://jsonld.com/jsonld-audit-skill/) 
+The companion blog post [here](https://jsonld.com/jsonld-audit-skill/) 
 
 ## How to install
 
